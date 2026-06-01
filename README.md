@@ -56,12 +56,12 @@
 
 <h2>🤳 Connect with me:</h2>
 
-[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][[linkedin](https://www.linkedin.com/in/sarkerab/)]
 [<img align="left" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
 [<img align="left" alt="Twitter / X" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
 [<img align="left" alt="Personal Site" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/aboutdotme.svg" />][website]
 
-[[linkedin]: https://www.linkedin.com/in/sarkerab/
+[[linkedin]: 
 [youtube]: https://www.youtube.com/@YOUR_CHANNEL
 [twitter]: https://twitter.com/YOUR_HANDLE
 [website]: https://YOUR_WEBSITE.com
