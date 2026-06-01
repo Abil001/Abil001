@@ -61,7 +61,7 @@
 [<img align="left" alt="Twitter / X" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
 [<img align="left" alt="Personal Site" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/aboutdotme.svg" />][website]
 
-[linkedin]: https://linkedin.com/in/YOUR_LINKEDIN
+[[linkedin](https://www.linkedin.com/in/sarkerab/)]: https://linkedin.com/in/YOUR_LINKEDIN
 [youtube]: https://www.youtube.com/@YOUR_CHANNEL
 [twitter]: https://twitter.com/YOUR_HANDLE
 [website]: https://YOUR_WEBSITE.com
