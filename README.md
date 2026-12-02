@@ -1,7 +1,7 @@
-<h1>Hi, I'm Sarker Abdullah Abil 👋 <br/><a href="https://github.com/YOUR_GITHUB_USERNAME">Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">Blue Team / SOC Analyst</a>, <a href="https://YOUR_BLOG_OR_PORTFOLIO.com">Security Blogger</a></h1>
-
-<p>🔐 Aspiring/Practicing <b>YOUR_ROLE</b> (e.g. SOC Analyst, Penetration Tester, Security Engineer). I build hands-on labs, document my learning, and share write-ups. Always learning, always breaking (ethically) and fixing things.</p>
-
+<h1>Hi, I'm Sarker Abdullah Abil (Abil) 👋</h1>
+<p>🎓 Final-year Bachelor of IT (Cyber Security) student at CQUniversity Australia<br/>
+🛡️ Aspiring SOC Analyst, currently looking for IT Support / Junior SOC roles<br/>
+🔬 I build home labs and document what I learn</p>
 ---
 
 <h2>🛡️ Cybersecurity Projects & Home Labs:</h2>
@@ -50,16 +50,17 @@
 <h2>📊 GitHub Stats</h2>
 
 <p>
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=Abil001&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
 <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
 </p>
 
 <h2>🤳 Connect with me:</h2>
 
-[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][[linkedin](https://www.linkedin.com/in/sarkerab/)]
-[<img align="left" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="Twitter / X" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="Personal Site" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/aboutdotme.svg" />][website]
+<h2>🤝 Connect with me</h2>
+<p>
+  <a href="https://www.linkedin.com/in/sarkerab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 [[linkedin]: 
 [youtube]: https://www.youtube.com/@YOUR_CHANNEL
@@ -68,12 +69,4 @@
 
 <br/>
 
-<!--
-**YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME** is a ✨ special ✨ repository because its README.md appears on your GitHub profile.
-- 🔭 I'm currently working on ...
-- 🌱 I'm currently learning ...
-- 👯 I'm looking to collaborate on ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+
